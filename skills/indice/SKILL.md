@@ -11,16 +11,6 @@ description: "Índice de los 11 formularios de Protección de datos y control em
 
 Para el control de la actividad y los datos de la plantilla: información sobre protección de datos a los empleados, videovigilancia y geolocalización, uso de medios informáticos y teléfono de empresa, desconexión digital, códigos de conducta y de vestimenta, y cláusulas de confidencialidad.
 
-## Cómo se usa
-
-Cuéntale a Claude qué documento necesitas y para qué caso. Esta skill busca en la lista de abajo el formulario que mejor encaja (por tipo de documento y por su nombre) y lo abre. Si hay dos o tres que encajan, te los propone para que elijas.
-
-Ejemplos de petición:
-
-- «Información sobre protección de datos a los empleados»
-- «Normas sobre el uso de los equipos informáticos de la empresa»
-- «Cláusula de confidencialidad y desconexión digital»
-
 ## Instrucciones para Claude
 
 ### Paso 0: Jurisprudenciator en esta skill (obligatorio)
@@ -46,11 +36,11 @@ Cita solo lo que devuelva Jurisprudenciator (artículo vigente, ECLI o ROJ, dato
 
 ### Cómo elegir
 
-Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-datos-y-control-del-trabajador:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md`.
+Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-datos-y-control-del-trabajador:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md` y el procedimiento obligatorio de todos los formularios, en `procedimiento.md` (ambos en esta carpeta).
 
 ### Cómo usar el formulario elegido
 
-Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (puede pasar cuando hay muchas skills instaladas), lee directamente su fichero `SKILL.md`: está en la carpeta hermana de esta (`../<skill>/SKILL.md`). Síguelo igual que si la hubieras invocado: el formulario que se rellena está en `../<skill>/assets/formulario.md` y la guía del tema es el `marco.md` de esta carpeta.
+Invoca su skill. Si no aparece en tu lista de skills disponibles, lee directamente `../<skill>/SKILL.md` y síguelo igual: el formulario está en `../<skill>/assets/formulario.md`.
 
 ### Comunicaciones, requerimientos y cartas (4)
 
@@ -60,7 +50,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | LAB-0363 | Aviso al trabajador de videovigilancia, control de jornada o geolocalización | `aviso-trabajador-videovigilancia-control-jornada-lab-0363` |
 | LAB-0364 | Comunicación al trabajador de las normas y controles sobre el uso de los equipos informáticos | `comunicacion-trabajador-normas-controles-sobre-uso-lab-0364` |
 | LAB-0365 | Comunicación al trabajador de las normas y controles sobre el uso del teléfono de empresa | `comunicacion-trabajador-normas-controles-sobre-uso-lab-0365` |
-
 ### Escritos de trámite y otros (7)
 
 | Código | Formulario | Skill |
